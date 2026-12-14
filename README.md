@@ -99,8 +99,8 @@ Currently, I’m exploring **AS/400 systems** and **RPG programming**, expanding
 
 ### 📅 **Today’s Dynamic Highlight**
 
-- **Updated:** Sun Dec 13 2026
-- **Quote of the Day:** *“The only way to learn a new programming language is by writing programs in it.” – Dennis Ritchie*
+- **Updated:** Mon Dec 14 2026
+- **Quote of the Day:** *“A primary cause of complexity is that software vendors uncritically adopt almost any feature that users want.” – Niklaus Wirth*
 
 
 <p align="center">
