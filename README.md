@@ -99,8 +99,8 @@ Currently, I’m exploring **AS/400 systems** and **RPG programming**, expanding
 
 ### 📅 **Today’s Dynamic Highlight**
 
-- **Updated:** Sun Dec 20 2026
-- **Quote of the Day:** *“The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.” – Tom Cargill*
+- **Updated:** Mon Dec 21 2026
+- **Quote of the Day:** *“Every great developer you know got there by solving problems they were unqualified to solve until they actually did it.” – Patrick McKenzie*
 
 
 <p align="center">
